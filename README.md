@@ -6,13 +6,13 @@
 
 🎉 **Accepted by ACM Multimedia 2026**
 
-Xiangfei Sheng<sup>\*</sup>, Weidong Zou<sup>\*</sup>, Tianjiao Gu, Zhichao Yang, Pengfei Chen, Leida Li<sup>\dagger</sup>
+Xiangfei Sheng<sup>&ast;</sup>, Weidong Zou<sup>&ast;</sup>, Tianjiao Gu, Zhichao Yang, Pengfei Chen, Leida Li<sup>&dagger;</sup>
 
 Xidian University
 
 [Project Page](https://welldky.github.io/AGIDefect-Homepage/)
 
-<sup>\*</sup> Equal contribution &nbsp;&nbsp; <sup>\dagger</sup> Corresponding author
+<sup>&ast;</sup> Equal contribution &nbsp;&nbsp; <sup>&dagger;</sup> Corresponding author
 
 </div>
 
