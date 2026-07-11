@@ -10,8 +10,6 @@ Xiangfei Sheng<sup>&ast;</sup>, Weidong Zou<sup>&ast;</sup>, Tianjiao Gu, Zhicha
 
 Xidian University
 
-[Project Page](https://welldky.github.io/AGIDefect-Homepage/)
-
 <sup>&ast;</sup> Equal contribution &nbsp;&nbsp; <sup>&dagger;</sup> Corresponding author
 
 </div>
